@@ -1,0 +1,80 @@
+.w-20{
+  width: 20%;
+}
+.w-30{
+  width: 30%;
+}
+.logo-text {
+  width: 200px;
+}
+
+/* For tablets (max width 768px) */
+@media (max-width: 768px) {
+  .logo-text {
+    width: 100px;
+  }
+}
+
+/* For mobile devices (max width 480px) */
+@media (max-width: 480px) {
+  .logo-text {
+    width: 50px;
+  }
+}
+
+.bi{
+  margin-right: 10px;
+}
+.story{
+  height: 100px;
+}
+.dp{
+  height: 10px;
+}
+
+
+/* ✅ Hides scrollbar but keeps horizontal scrolling */
+.hide-scrollbar {
+  scrollbar-width: none;       /* Firefox */
+  -ms-overflow-style: none;    /* IE and Edge */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;               /* Chrome, Safari */
+}
+.reels-page {
+  height: 100vh;
+  width: 100%;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+}
+
+.reel {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  scroll-snap-align: start;
+  background: black;
+}
+
+.reel-video {
+  width: 100%;
+  height: 100%;
+}
+
+.reel-info {
+  position: absolute;
+  bottom: 80px;
+  left: 15px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.reel-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
